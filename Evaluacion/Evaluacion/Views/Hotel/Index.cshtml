@@ -1,19 +1,52 @@
 ﻿@model IEnumerable<TuProyecto.Models.Hotel>
 
 @{
-    ViewData["Title"] = "Hoteles";
+    ViewData["Title"] = "Explorar Hoteles";
 }
 
+<style>
+    .hotel-card {
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+        .hotel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+        }
+
+    .hotel-img {
+        height: 200px;
+        object-fit: cover;
+        width: 100%;
+    }
+
+    .price {
+        font-size: 20px;
+        font-weight: bold;
+        color: #ff385c;
+    }
+
+    .btn-custom {
+        background-color: #ff385c;
+        color: white;
+        border-radius: 8px;
+    }
+</style>
+
 <div class="d-flex justify-content-between align-items-center mb-4">
-    <h2 class="fw-bold">🏨 Lista de Hoteles</h2>
+    <h2 class="fw-bold">🔍 Explorar Hoteles</h2>
 
     <div>
-        <a asp-action="Create" class="btn btn-primary me-2">
-            <i class="bi bi-plus-circle"></i> Nuevo Hotel
+        <a asp-action="Create" class="btn btn-custom me-2">
+            + Nuevo Hotel
         </a>
 
         <a href="/Reporte/HotelesPDF" class="btn btn-dark">
-            <i class="bi bi-file-earmark-pdf"></i> Descargar PDF
+            📄 PDF
         </a>
     </div>
 </div>
@@ -23,8 +56,8 @@
     @if (!Model.Any())
     {
         <div class="col-12">
-            <div class="alert alert-warning text-center">
-                No hay hoteles registrados.
+            <div class="alert alert-info text-center">
+                No hay hoteles disponibles
             </div>
         </div>
     }
@@ -33,34 +66,45 @@
         @foreach (var item in Model)
         {
             <div class="col-md-4 mb-4">
-                <div class="card h-100 p-3">
 
-                    <div class="card-body d-flex flex-column">
+                <div class="card hotel-card">
 
-                        <h4 class="card-title fw-bold">@item.Nombre</h4>
+                    <!-- Imagen -->
+                    <img src="https://source.unsplash.com/400x300/?hotel"
+                         class="hotel-img" />
 
-                        <p class="text-muted mb-2">
-                            <i class="bi bi-geo-alt"></i> @item.Direccion
+                    <div class="p-3">
+
+                        <h5 class="fw-bold">@item.Nombre</h5>
+
+                        <p class="text-muted mb-1">
+                            📍 @item.Direccion
                         </p>
 
-                        <h5 class="text-danger fw-bold mb-3">
+                        <div class="price mb-2">
                             $@item.PrecioPorNoche / noche
-                        </h5>
+                        </div>
 
-                        <p class="flex-grow-1">
+                        <p class="small text-muted">
                             @item.Descripcion
                         </p>
 
                         <div class="d-flex justify-content-between mt-3">
 
+                            <!-- BOTÓN RESERVAR -->
+                            <a href="/Reserva/Create?hotelId=@item.Id"
+                               class="btn btn-success btn-sm">
+                                📅 Reservar
+                            </a>
+
                             <a asp-action="Edit" asp-route-id="@item.Id"
                                class="btn btn-warning btn-sm">
-                                <i class="bi bi-pencil"></i> Editar
+                                ✏️ Editar
                             </a>
 
                             <a asp-action="Delete" asp-route-id="@item.Id"
-                               class="btn btn-danger btn-sm">
-                                <i class="bi bi-trash"></i> Eliminar
+                               class="btn btn-outline-danger btn-sm">
+                                🗑️ Eliminar
                             </a>
 
                         </div>
@@ -68,12 +112,9 @@
                     </div>
 
                 </div>
+
             </div>
         }
     }
 
 </div>
-
-@section Scripts {
-    <partial name="_ValidationScriptsPartial" />
-}
