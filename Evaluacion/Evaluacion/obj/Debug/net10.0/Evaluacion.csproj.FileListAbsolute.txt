@@ -1,0 +1,10 @@
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.csproj.AssemblyReference.cache
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.AssemblyInfoInputs.cache
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.AssemblyInfo.cs
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.RazorAssemblyInfo.cache
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.RazorAssemblyInfo.cs
+C:\Users\Estudiante\source\repos\Evaluacion\Evaluacion\Evaluacion\obj\Debug\net10.0\Evaluacion.sourcelink.json

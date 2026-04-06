@@ -1,0 +1,49 @@
+﻿<h2 class="mb-4">📊 Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center bg-primary text-white">
+            <h3>@ViewBag.TotalHoteles</h3>
+            <p>Hoteles</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center bg-success text-white">
+            <h3>@ViewBag.TotalUsuarios</h3>
+            <p>Usuarios</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4 text-center bg-danger text-white">
+            <h3>@ViewBag.TotalReservas</h3>
+            <p>Reservas</p>
+        </div>
+    </div>
+
+</div>
+
+<hr />
+
+<canvas id="grafico"></canvas>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        var ctx = document.getElementById('grafico');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Enero', 'Febrero', 'Marzo'],
+                datasets: [{
+                    label: 'Reservas',
+                    data: [10, 20, 15]
+                }]
+            }
+        });
+    </script>
+}

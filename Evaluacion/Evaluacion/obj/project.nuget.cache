@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "p86EwDU3xWM=",
+  "dgSpecHash": "ZlxZCPwhdhc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Estudiante\\source\\repos\\Evaluacion\\Evaluacion\\Evaluacion.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Estudiante\\source\\repos\\Evaluacion\\Evaluacion\\Evaluacion\\Evaluacion.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Estudiante\\.nuget\\packages\\itext\\9.6.0\\itext.9.6.0.nupkg.sha512",
+    "C:\\Users\\Estudiante\\.nuget\\packages\\itext.commons\\9.6.0\\itext.commons.9.6.0.nupkg.sha512",
+    "C:\\Users\\Estudiante\\.nuget\\packages\\itext7\\9.6.0\\itext7.9.6.0.nupkg.sha512",
+    "C:\\Users\\Estudiante\\.nuget\\packages\\microsoft.dotnet.platformabstractions\\1.1.0\\microsoft.dotnet.platformabstractions.1.1.0.nupkg.sha512",
+    "C:\\Users\\Estudiante\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.2\\microsoft.extensions.dependencymodel.10.0.2.nupkg.sha512"
+  ],
   "logs": []
 }
